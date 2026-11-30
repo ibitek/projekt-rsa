@@ -116,6 +116,18 @@ a{color:var(--green);text-underline-offset:3px}
     <p class="note">Program od razu liczy reszty po kolejnych mnożeniach, więc nie musi zapisywać ogromnej liczby 1317<sup>1783</sup>.</p>
   </section>
 
+  <section class="slide" aria-labelledby="biblioteki" hidden>
+    <p class="eyebrow">Nasz program · początek kodu</p>
+    <h2 id="biblioteki" tabindex="-1">Po co nam te trzy nagłówki?</h2>
+    <p>Dyrektywa <code>#include</code> dołącza nagłówek, dzięki któremu kompilator zna funkcje używane dalej w programie.</p>
+    <div class="flow">
+      <div class="card"><h3><code>&lt;cstdio&gt;</code></h3><p><code>getchar()</code> czyta znak z klawiatury, a <code>putchar()</code> wypisuje znak na ekran. Z tego nagłówka korzystamy też przy otwieraniu pliku przez <code>fopen()</code>.</p></div>
+      <div class="card"><h3><code>&lt;cstdlib&gt;</code></h3><p>W menu wpisujemy tekst, np. „2”. Funkcja <code>strtol()</code> zamienia go na liczbę. Program sprawdza wtedy, czy wybrana opcja mieści się w dozwolonym zakresie.</p></div>
+      <div class="card"><h3><code>&lt;windows.h&gt;</code></h3><p><code>SetConsoleCP(65001)</code> ustawia UTF-8 dla wejścia konsoli, a <code>SetConsoleOutputCP(65001)</code> dla wyświetlanego tekstu.</p></div>
+    </div>
+    <p class="note"><code>#ifdef _WIN32</code> sprawia, że nagłówek Windows dołączamy tylko przy kompilacji programu dla tego systemu.</p>
+  </section>
+
   <section class="slide" aria-labelledby="s5" hidden>
     <p class="eyebrow">Nasz program</p>
     <h2 id="s5" tabindex="-1">Od wiadomości do pliku</h2>
@@ -148,7 +160,7 @@ a{color:var(--green);text-underline-offset:3px}
 <nav aria-label="Nawigacja prezentacji">
   <button type="button" id="full">Pełny ekran</button>
   <progress id="progress" value="1" max="6" aria-label="Postęp prezentacji"></progress>
-  <span id="position" aria-live="polite">1 / 6</span>
+  <span id="position" aria-live="polite">1 / 7</span>
   <button type="button" id="prev" aria-label="Poprzedni slajd" disabled>← Wstecz</button>
   <button type="button" id="next" class="primary" aria-label="Następny slajd">Dalej →</button>
 </nav>
